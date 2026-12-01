@@ -1,0 +1,20 @@
+name: Unzip site v2
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  unzip:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Extract v2 archive and clean up
+        run: |
+          unzip -o beautifulwomenstyles-site-v2.zip
+          rm beautifulwomenstyles-site-v2.zip
+          rm .github/workflows/unzip-site-v2.yml
+          git config user.name "beautifulwomenstyles"
+          git config user.email "beautifulwomenstyles@users.noreply.github.com"
+          git add -A
+          git commit -m "Add 15 new looks — 37 total"
+          git push
