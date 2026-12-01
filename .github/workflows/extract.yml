@@ -1,0 +1,27 @@
+name: Extract site archive
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  extract:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Extract site archive
+        run: |
+          test -f beautifulwomenstyles-site.zip || exit 0
+          unzip -o beautifulwomenstyles-site.zip
+          rm beautifulwomenstyles-site.zip
+          rm -f .github/workflows/extract.yml
+          rmdir .github/workflows .github 2>/dev/null || true
+      - name: Commit extracted site
+        run: |
+          git config user.name "beautifulwomenstyles"
+          git config user.email "herysmith085@gmail.com"
+          git add -A
+          git diff --cached --quiet && exit 0
+          git commit -m "Beautiful Women Style site — 22 looks"
+          git push
