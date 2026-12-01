@@ -1,0 +1,28 @@
+# Image map — Beautiful Women Style site
+
+Each `img-NN.jpg` is one of our own pin images, copied from `~/workspace/pinterest/pins/`.
+
+| Site image | Source file | Title | Board |
+|---|---|---|---|
+| img-01.jpg | `media-generation-pin-sheer-mesh-tops-0-3edbed53-5de6-42e9-b8bb-b3d87cf8c288.jpg` | Black Sheer Mesh Top with Cream Satin Camisole | Sheer and Mesh Tops |
+| img-02.jpg | `media-generation-pin-sheer-mesh-tops-2-0-6dce4753-15dc-44db-b806-423f5c243d20.jpg` | Brown Ruched Off-Shoulder Sheer Mesh Top with White Midi Skirt | Sheer and Mesh Tops |
+| img-03.jpg | `media-generation-pin-brown-tops-jeans-0-7c2dd2cb-0326-4b54-997b-00cfec6d2657.jpg` | Brown Cable Knit Sweater with Blue Straight Jeans | Brown Tops and Jeans |
+| img-04.jpg | `media-generation-pin-corduroy-dress-0-c795c75a-ed1b-4d41-ac9b-6db7de205f45.jpg` | Brown Corduroy Shirt Dress with Tie Waist | Corduroy Dresses and Overalls |
+| img-05.jpg | `media-generation-pin-christmas-nail-art-0-888dd002-7d3f-44cd-bfc8-18646a0a6310.jpg` | Pink Red and Green Christmas Nails with Gold Snowflakes | Christmas Nail Art |
+| img-06.jpg | `media-generation-pin-colorful-acrylic-nails-0-609ecb57-e715-46a3-af99-fe8693a5d3b2.jpg` | Pastel Ombre Stiletto Acrylic Nails | Colorful Acrylic Nails |
+| img-07.jpg | `media-generation-pin-concrete-garden-crafts-0-222077e0-a7f8-4eb3-b7ab-e95287235e09.jpg` | Concrete Herb Planters with Wooden Labels | Concrete Garden Crafts |
+| img-08.jpg | `media-generation-pin-index-card-storage-0-cfeec782-e55b-4255-a1c6-72f08a2b93a0.jpg` | Clear Index Card Storage Box with Pastel Dividers | Index Card Storage Systems |
+| img-09.jpg | `media-generation-pin-2026-11-30-sheer-mesh-tops-0-23826af0-835b-4ee8-a8bc-73ec0f0a7382.jpg` | White Sheer Mesh Top with Floral Embroidery for Women | Sheer and Mesh Tops |
+| img-10.jpg | `media-generation-pin-2026-11-30-brown-tops-jean-0-27350982-e9e4-4656-a74e-888ceaa92776.jpg` | Chocolate Brown Ribbed Turtleneck with Dark Wide-Leg Jeans | Brown Tops and Jeans |
+| img-11.jpg | `media-generation-pin-2026-11-30-corduroy-overal-0-9f466131-1683-46b1-99b3-8f64bc679155.jpg` | Rust Corduroy Pinafore Overalls with Cream Turtleneck | Corduroy Dresses and Overalls |
+| img-12.jpg | `media-generation-pin-2026-11-30-christmas-nail-0-13d32f8f-c1e1-4f98-9f78-e08b129b404d.jpg` | Emerald Green Snowflake Nails | Christmas Nail Art |
+| img-13.jpg | `media-generation-pin-2026-11-30-colorful-acryli-0-cc5a4d38-4ef1-45a0-93b3-f63f46b292fe.jpg` | Bold Rainbow Acrylic Nails | Colorful Acrylic Nails |
+| img-14.jpg | `media-generation-pin-2026-11-30-concrete-garden-0-f980fb53-7921-4fb2-9fce-f380b8e83a23.jpg` | Concrete Leaf Stepping Stones & Mushroom Garden Ornaments | Concrete Garden Crafts |
+| img-15.jpg | `media-generation-pin-2026-11-30-index-card-stor-0-8dd3d67a-4a1f-427b-aee0-62b2634e5a7c.jpg` | Wooden Index Card Storage Box for Desk Organization | Index Card Storage Systems |
+| img-16.jpg | `media-generation-pin-2026-12-01-sheer-mesh-tops-0-6097bfe6-8952-4826-9dfe-7b009d9b3f2c.jpg` | Dusty Rose Sheer Mesh Top with Ruffle Cuffs for Women | Sheer and Mesh Tops |
+| img-17.jpg | `media-generation-pin-2026-12-01-brown-tops-jean-0-7121f618-624b-430d-9cf1-4b9e119a08a9.jpg` | Camel Brown Oversized Cable Knit Sweater with Light Wash Straight Jeans | Brown Tops and Jeans |
+| img-18.jpg | `media-generation-pin-2026-12-01-corduroy-dresse-0-2366088b-be37-48fb-a1c2-92304b242b2f.jpg` | Forest Green Corduroy Pinafore Overall Dress with Striped Shirt | Corduroy Dresses and Overalls |
+| img-19.jpg | `media-generation-pin-2026-12-01-christmas-nail-0-9a890d55-eaeb-4073-8ae1-27ad53743e28.jpg` | Red and Gold Glitter Christmas Nails | Christmas Nail Art |
+| img-20.jpg | `media-generation-pin-2026-12-01-colorful-acryli-0-53304533-fc5e-4369-87ff-95fff0d1cdc7.jpg` | Turquoise Coral Geometric Nails | Colorful Acrylic Nails |
+| img-21.jpg | `media-generation-pin-2026-12-01-concrete-garden-0-6d864296-9f3a-49f4-89e3-392b10c499a6.jpg` | Concrete Bird Bath and Succulent Planters DIY | Concrete Garden Crafts |
+| img-22.jpg | `media-generation-pin-2026-12-01-index-card-stor-0-5918061a-e08b-4022-a1a3-9722480a0ce2.jpg` | Black Metal Index Card File Box with Kraft Dividers | Index Card Storage Systems |
