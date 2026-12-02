@@ -1,0 +1,65 @@
+# Image map — Beautiful Women Style site
+
+Each `img-NN.jpg` is one of our own pin images, copied from `~/workspace/pinterest/pins/`.
+
+| Site image | Source file | Title | Board |
+|---|---|---|---|
+| img-01.jpg | `media-generation-pin-sheer-mesh-tops-0-3edbed53-5de6-42e9-b8bb-b3d87cf8c288.jpg` | Black Sheer Mesh Top with Cream Satin Camisole | Sheer and Mesh Tops |
+| img-02.jpg | `media-generation-pin-sheer-mesh-tops-2-0-6dce4753-15dc-44db-b806-423f5c243d20.jpg` | Brown Ruched Off-Shoulder Sheer Mesh Top with White Midi Skirt | Sheer and Mesh Tops |
+| img-03.jpg | `media-generation-pin-brown-tops-jeans-0-7c2dd2cb-0326-4b54-997b-00cfec6d2657.jpg` | Brown Cable Knit Sweater with Blue Straight Jeans | Brown Tops and Jeans |
+| img-04.jpg | `media-generation-pin-corduroy-dress-0-c795c75a-ed1b-4d41-ac9b-6db7de205f45.jpg` | Brown Corduroy Shirt Dress with Tie Waist | Corduroy Dresses and Overalls |
+| img-05.jpg | `media-generation-pin-christmas-nail-art-0-888dd002-7d3f-44cd-bfc8-18646a0a6310.jpg` | Pink Red and Green Christmas Nails with Gold Snowflakes | Christmas Nail Art |
+| img-06.jpg | `media-generation-pin-colorful-acrylic-nails-0-609ecb57-e715-46a3-af99-fe8693a5d3b2.jpg` | Pastel Ombre Stiletto Acrylic Nails | Colorful Acrylic Nails |
+| img-07.jpg | `media-generation-pin-concrete-garden-crafts-0-222077e0-a7f8-4eb3-b7ab-e95287235e09.jpg` | Concrete Herb Planters with Wooden Labels | Concrete Garden Crafts |
+| img-08.jpg | `media-generation-pin-index-card-storage-0-cfeec782-e55b-4255-a1c6-72f08a2b93a0.jpg` | Clear Index Card Storage Box with Pastel Dividers | Index Card Storage Systems |
+| img-09.jpg | `media-generation-pin-2026-11-30-sheer-mesh-tops-0-23826af0-835b-4ee8-a8bc-73ec0f0a7382.jpg` | White Sheer Mesh Top with Floral Embroidery for Women | Sheer and Mesh Tops |
+| img-10.jpg | `media-generation-pin-2026-11-30-brown-tops-jean-0-27350982-e9e4-4656-a74e-888ceaa92776.jpg` | Chocolate Brown Ribbed Turtleneck with Dark Wide-Leg Jeans | Brown Tops and Jeans |
+| img-11.jpg | `media-generation-pin-2026-11-30-corduroy-overal-0-9f466131-1683-46b1-99b3-8f64bc679155.jpg` | Rust Corduroy Pinafore Overalls with Cream Turtleneck | Corduroy Dresses and Overalls |
+| img-12.jpg | `media-generation-pin-2026-11-30-christmas-nail-0-13d32f8f-c1e1-4f98-9f78-e08b129b404d.jpg` | Emerald Green Snowflake Nails | Christmas Nail Art |
+| img-13.jpg | `media-generation-pin-2026-11-30-colorful-acryli-0-cc5a4d38-4ef1-45a0-93b3-f63f46b292fe.jpg` | Bold Rainbow Acrylic Nails | Colorful Acrylic Nails |
+| img-14.jpg | `media-generation-pin-2026-11-30-concrete-garden-0-f980fb53-7921-4fb2-9fce-f380b8e83a23.jpg` | Concrete Leaf Stepping Stones & Mushroom Garden Ornaments | Concrete Garden Crafts |
+| img-15.jpg | `media-generation-pin-2026-11-30-index-card-stor-0-8dd3d67a-4a1f-427b-aee0-62b2634e5a7c.jpg` | Wooden Index Card Storage Box for Desk Organization | Index Card Storage Systems |
+| img-16.jpg | `media-generation-pin-2026-12-01-sheer-mesh-tops-0-6097bfe6-8952-4826-9dfe-7b009d9b3f2c.jpg` | Dusty Rose Sheer Mesh Top with Ruffle Cuffs for Women | Sheer and Mesh Tops |
+| img-17.jpg | `media-generation-pin-2026-12-01-brown-tops-jean-0-7121f618-624b-430d-9cf1-4b9e119a08a9.jpg` | Camel Brown Oversized Cable Knit Sweater with Light Wash Straight Jeans | Brown Tops and Jeans |
+| img-18.jpg | `media-generation-pin-2026-12-01-corduroy-dresse-0-2366088b-be37-48fb-a1c2-92304b242b2f.jpg` | Forest Green Corduroy Pinafore Overall Dress with Striped Shirt | Corduroy Dresses and Overalls |
+| img-19.jpg | `media-generation-pin-2026-12-01-christmas-nail-0-9a890d55-eaeb-4073-8ae1-27ad53743e28.jpg` | Red and Gold Glitter Christmas Nails | Christmas Nail Art |
+| img-20.jpg | `media-generation-pin-2026-12-01-colorful-acryli-0-53304533-fc5e-4369-87ff-95fff0d1cdc7.jpg` | Turquoise Coral Geometric Nails | Colorful Acrylic Nails |
+| img-21.jpg | `media-generation-pin-2026-12-01-concrete-garden-0-6d864296-9f3a-49f4-89e3-392b10c499a6.jpg` | Concrete Bird Bath and Succulent Planters DIY | Concrete Garden Crafts |
+| img-22.jpg | `media-generation-pin-2026-12-01-index-card-stor-0-5918061a-e08b-4022-a1a3-9722480a0ce2.jpg` | Black Metal Index Card File Box with Kraft Dividers | Index Card Storage Systems |
+| img-23.jpg | `media-generation-pin-2026-12-01-extra-sheer-mesh-tops-1.jpg` | Ivory Sheer Mesh Blouse with Lace Trim and High-Waist Trousers | Sheer and Mesh Tops |
+| img-24.jpg | `media-generation-pin-2026-12-01-extra-sheer-mesh-tops-2.jpg` | Sage Green Sheer Mesh Top with Pearl Button Details for Women | Sheer and Mesh Tops |
+| img-25.jpg | `media-generation-pin-2026-12-01-extra-sheer-mesh-tops-3.jpg` | Blush Pink Sheer Mesh Top with Ruffled Hem and White Jeans | Sheer and Mesh Tops |
+| img-26.jpg | `media-generation-pin-2026-12-01-extra-brown-tops-jeans-1.jpg` | Tan Brown Suede Jacket with Cream Knit Top and Blue Skinny Jeans | Brown Tops and Jeans |
+| img-27.jpg | `media-generation-pin-2026-12-01-extra-brown-tops-jeans-2.jpg` | Espresso Brown Leather Jacket with Beige Top and Dark Denim Jeans | Brown Tops and Jeans |
+| img-28.jpg | `media-generation-pin-2026-12-01-extra-corduroy-dresses-overalls-1.jpg` | Mustard Corduroy Midi Dress with White Blouse | Corduroy Dresses and Overalls |
+| img-29.jpg | `media-generation-pin-2026-12-01-extra-corduroy-dresses-overalls-2.jpg` | Burgundy Corduroy Dungaree Overalls with Striped Long Sleeve Top | Corduroy Dresses and Overalls |
+| img-30.jpg | `media-generation-pin-2026-12-01-extra-christmas-nail-art-1.jpg` | Silver Glitter Christmas Nails with Red Reindeer Accents | Christmas Nail Art |
+| img-31.jpg | `media-generation-pin-2026-12-01-extra-christmas-nail-art-2.jpg` | Gold and White Snowflake Christmas Nails with Green Holly | Christmas Nail Art |
+| img-32.jpg | `media-generation-pin-2026-12-01-extra-colorful-acrylic-nails-1.jpg` | Lavender Matte Coffin Acrylic Nails with Silver Glitter Tips | Colorful Acrylic Nails |
+| img-33.jpg | `media-generation-pin-2026-12-01-extra-colorful-acrylic-nails-2.jpg` | Coral Pink Almond Acrylic Nails with White Floral Art | Colorful Acrylic Nails |
+| img-34.jpg | `media-generation-pin-2026-12-01-extra-concrete-garden-crafts-1.jpg` | Concrete Garden Gnome and Stone Lantern Ornaments DIY | Concrete Garden Crafts |
+| img-35.jpg | `media-generation-pin-2026-12-01-extra-concrete-garden-crafts-2.jpg` | Concrete Round Planters with Succulent Arrangements | Concrete Garden Crafts |
+| img-36.jpg | `media-generation-pin-2026-12-01-extra-index-card-storage-1.jpg` | Bamboo Index Card Organizer Box with Brass Label Holders | Index Card Storage Systems |
+| img-37.jpg | `media-generation-pin-2026-12-01-extra-index-card-storage-2.jpg` | White Acrylic Index Card Holder with Colorful Tabs | Index Card Storage Systems |
+| img-38.jpg | `media-generation-pin-2026-12-02-sheer-mesh-tops-1.jpg` | Lavender Sheer Mesh Blouse with Floral Applique and Cream Trousers | Sheer and Mesh Tops |
+| img-39.jpg | `media-generation-pin-2026-12-02-sheer-mesh-tops-2.jpg` | Teal Sheer Mesh Top with Sequin Details and White Skirt | Sheer and Mesh Tops |
+| img-40.jpg | `media-generation-pin-2026-12-02-sheer-mesh-tops-3.jpg` | Burgundy Sheer Mesh Top with Bell Sleeves and Black Jeans | Sheer and Mesh Tops |
+| img-41.jpg | `media-generation-pin-2026-12-02-brown-tops-jeans-1.jpg` | Camel Brown Oversized Cardigan with White Tee and Blue Jeans | Brown Tops and Jeans |
+| img-42.jpg | `media-generation-pin-2026-12-02-brown-tops-jeans-2.jpg` | Chocolate Brown Leather Pants with Cream Knit Sweater | Brown Tops and Jeans |
+| img-43.jpg | `media-generation-pin-2026-12-02-brown-tops-jeans-3.jpg` | Mocha Brown Plaid Shirt with Dark Skinny Jeans | Brown Tops and Jeans |
+| img-44.jpg | `media-generation-pin-2026-12-02-corduroy-dresses-overalls-1.jpg` | Olive Green Corduroy Overall Dress with White Turtleneck | Corduroy Dresses and Overalls |
+| img-45.jpg | `media-generation-pin-2026-12-02-corduroy-dresses-overalls-2.jpg` | Rust Brown Corduroy Wide-Leg Overalls with Striped Tee | Corduroy Dresses and Overalls |
+| img-46.jpg | `media-generation-pin-2026-12-02-corduroy-dresses-overalls-3.jpg` | Tan Corduroy Shirt Dress with Brown Belt | Corduroy Dresses and Overalls |
+| img-47.jpg | `media-generation-pin-2026-12-02-christmas-nail-art-1.jpg` | Red and Green Candy Cane Christmas Nails with White Snowflakes | Christmas Nail Art |
+| img-48.jpg | `media-generation-pin-2026-12-02-christmas-nail-art-2.jpg` | Gold Glitter Christmas Tree Nails with Red Baubles | Christmas Nail Art |
+| img-49.jpg | `media-generation-pin-2026-12-02-christmas-nail-art-3.jpg` | Blue and Silver Winter Wonderland Christmas Nails | Christmas Nail Art |
+| img-50.jpg | `media-generation-pin-2026-12-02-colorful-acrylic-nails-1.jpg` | Hot Pink Stiletto Acrylic Nails with Gold Foil Accents | Colorful Acrylic Nails |
+| img-51.jpg | `media-generation-pin-2026-12-02-colorful-acrylic-nails-2.jpg` | Mint Green Square Acrylic Nails with Daisy Art | Colorful Acrylic Nails |
+| img-52.jpg | `media-generation-pin-2026-12-02-colorful-acrylic-nails-3.jpg` | Sunset Ombre Almond Acrylic Nails with Rhinestones | Colorful Acrylic Nails |
+| img-53.jpg | `media-generation-pin-2026-12-02-concrete-garden-crafts-1.jpg` | Concrete Hanging Planters with Macrame Holders DIY | Concrete Garden Crafts |
+| img-54.jpg | `media-generation-pin-2026-12-02-concrete-garden-crafts-2.jpg` | Concrete Mushroom Garden Markers with Painted Caps | Concrete Garden Crafts |
+| img-55.jpg | `media-generation-pin-2026-12-02-concrete-garden-crafts-3.jpg` | Concrete Birdhouse with Moss Roof DIY | Concrete Garden Crafts |
+| img-56.jpg | `media-generation-pin-2026-12-02-index-card-storage-1.jpg` | Walnut Wood Index Card File Box with Gold Corners | Index Card Storage Systems |
+| img-57.jpg | `media-generation-pin-2026-12-02-index-card-storage-2.jpg` | Pastel Pink Index Card Organizer with Divider Tabs | Index Card Storage Systems |
+| img-58.jpg | `media-generation-pin-2026-12-02-index-card-storage-3.jpg` | Metal Mesh Index Card Holder for Desk | Index Card Storage Systems |
+| img-59.jpg | `media-generation-pin-2026-12-02-index-card-storage-4.jpg` | Leather Index Card Storage Case with Elastic Closure | Index Card Storage Systems |
