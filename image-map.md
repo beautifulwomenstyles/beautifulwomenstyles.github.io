@@ -85,3 +85,25 @@ Each `img-NN.jpg` is one of our own pin images, copied from `~/workspace/pintere
 | img-79.jpg | `media-generation-pin-2026-12-03-index-card-storage-1.jpg` | Rustic Wood Index Card Recipe Box with Brass Clasp | Index Card Storage Systems |
 | img-80.jpg | `media-generation-pin-2026-12-03-index-card-storage-2.jpg` | Clear Acrylic Index Card Display Stand for Desk | Index Card Storage Systems |
 | img-81.jpg | `media-generation-pin-2026-12-03-index-card-storage-3.jpg` | Vintage Floral Index Card Storage Tin | Index Card Storage Systems |
+| img-82.jpg | `media-generation-pin-2026-12-04-sheer-mesh-tops-1.jpg` | Cream Sheer Mesh Top with Gold Button Details and Beige Trousers | Sheer and Mesh Tops |
+| img-83.jpg | `media-generation-pin-2026-12-04-sheer-mesh-tops-2.jpg` | Powder Blue Sheer Mesh Top with Lace Cuffs and Cream Skirt | Sheer and Mesh Tops |
+| img-84.jpg | `media-generation-pin-2026-12-04-brown-tops-jeans-1.jpg` | Cinnamon Brown Knit Cardigan with White Top and Blue Jeans | Brown Tops and Jeans |
+| img-85.jpg | `media-generation-pin-2026-12-04-brown-tops-jeans-2.jpg` | Taupe Brown Oversized Sweater with Cream Wide-Leg Trousers | Brown Tops and Jeans |
+| img-86.jpg | `media-generation-pin-2026-12-04-brown-tops-jeans-3.jpg` | Mahogany Brown Faux Leather Jacket with Beige Knit Top and Black Jeans | Brown Tops and Jeans |
+| img-87.jpg | `media-generation-pin-2026-12-04-corduroy-dresses-overalls-1.jpg` | Cream Corduroy Pinafore Dress with Brown Blouse | Corduroy Dresses and Overalls |
+| img-88.jpg | `media-generation-pin-2026-12-04-corduroy-dresses-overalls-2.jpg` | Teal Corduroy Dungaree Dress with White Tee | Corduroy Dresses and Overalls |
+| img-89.jpg | `media-generation-pin-2026-12-04-corduroy-dresses-overalls-3.jpg` | Camel Corduroy Overall Dress with Striped Top | Corduroy Dresses and Overalls |
+| img-90.jpg | `media-generation-pin-2026-12-04-christmas-nail-art-1.jpg` | Green and Gold Glitter Christmas Nails with Snowflakes | Christmas Nail Art |
+| img-91.jpg | `media-generation-pin-2026-12-04-christmas-nail-art-2.jpg` | Candy Cane Striped Christmas Nails with Gold Glitter Tips | Christmas Nail Art |
+| img-92.jpg | `media-generation-pin-2026-12-04-christmas-nail-art-3.jpg` | Emerald Green Christmas Nails with Gold Star Accents | Christmas Nail Art |
+| img-93.jpg | `media-generation-pin-2026-12-04-christmas-nail-art-4.jpg` | Frosty White Christmas Nails with Silver Snowflakes | Christmas Nail Art |
+| img-94.jpg | `media-generation-pin-2026-12-04-colorful-acrylic-nails-1.jpg` | Baby Blue Almond Acrylic Nails with Silver Stars | Colorful Acrylic Nails |
+| img-95.jpg | `media-generation-pin-2026-12-04-colorful-acrylic-nails-2.jpg` | Cherry Red Square Acrylic Nails with Glossy Finish | Colorful Acrylic Nails |
+| img-96.jpg | `media-generation-pin-2026-12-04-colorful-acrylic-nails-3.jpg` | Lavender Ombre Coffin Acrylic Nails with Glitter Fade | Colorful Acrylic Nails |
+| img-97.jpg | `media-generation-pin-2026-12-04-colorful-acrylic-nails-4.jpg` | Neon Pink Almond Acrylic Nails with Rhinestone Tips | Colorful Acrylic Nails |
+| img-98.jpg | `media-generation-pin-2026-12-04-concrete-garden-crafts-1.jpg` | Concrete Garden Path Stones with Leaf Imprints DIY | Concrete Garden Crafts |
+| img-99.jpg | `media-generation-pin-2026-12-04-concrete-garden-crafts-2.jpg` | Concrete Owl Garden Statue with Succulent Planter DIY | Concrete Garden Crafts |
+| img-100.jpg | `media-generation-pin-2026-12-04-concrete-garden-crafts-3.jpg` | Concrete Mini Planters with Terracotta Accents DIY | Concrete Garden Crafts |
+| img-101.jpg | `media-generation-pin-2026-12-04-index-card-storage-1.jpg` | Mint Green Index Card Storage Box with Gold Clasp | Index Card Storage Systems |
+| img-102.jpg | `media-generation-pin-2026-12-04-index-card-storage-2.jpg` | Rose Gold Metal Index Card Holder with Marble Base | Index Card Storage Systems |
+| img-103.jpg | `media-generation-pin-2026-12-04-index-card-storage-3.jpg` | Navy Blue Fabric Index Card Storage Box with Leather Trim | Index Card Storage Systems |
