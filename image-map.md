@@ -107,3 +107,5 @@ Each `img-NN.jpg` is one of our own pin images, copied from `~/workspace/pintere
 | img-101.jpg | `media-generation-pin-2026-12-04-index-card-storage-1.jpg` | Mint Green Index Card Storage Box with Gold Clasp | Index Card Storage Systems |
 | img-102.jpg | `media-generation-pin-2026-12-04-index-card-storage-2.jpg` | Rose Gold Metal Index Card Holder with Marble Base | Index Card Storage Systems |
 | img-103.jpg | `media-generation-pin-2026-12-04-index-card-storage-3.jpg` | Navy Blue Fabric Index Card Storage Box with Leather Trim | Index Card Storage Systems |
+| img-104.jpg | `media-generation-img-104-0-6f3626a6-1bda-4211-8abe-5c170133045d.jpg` | Honey Brown Oversized Knit Sweater with Black Skinny Jeans | Brown Tops and Jeans |
+| img-105.jpg | `media-generation-img-105-0-55adbf77-41b8-4687-81b6-004e65f77b40.jpg` | Concrete Garden Bird Feeder with Wooden Roof DIY | Concrete Garden Crafts |
