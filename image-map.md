@@ -153,3 +153,25 @@ Each `img-NN.jpg` is one of our own pin images, copied from `~/workspace/pintere
 | img-147.jpg | `media-generation-media-generation-pin-2026-12-0-0-15cab2da-aed1-4e03-8718-563e257c164e.jpg` | Rust Red Corduroy Overalls with White Knit Sweater | Corduroy Dresses and Overalls |
 | img-148.jpg | `media-generation-media-generation-pin-2026-12-0-0-f123084f-5aaf-4503-aae2-dff27c43ad57.jpg` | Olive Green Corduroy Midi Dress with Beige Blouse | Corduroy Dresses and Overalls |
 | img-149.jpg | `media-generation-media-generation-pin-2026-12-0-0-0eb5e156-c776-467d-8ea1-0c51806309a7.jpg` | Chocolate Brown Corduroy Dungaree Dress with White Tee | Corduroy Dresses and Overalls |
+| img-150.jpg | `media-generation-dec8-img150-0-b2981be7-9155-4754-ba7a-4f4794507ca4.jpg` | Concrete Garden Fountain with Stone Basin DIY | Concrete Garden Crafts |
+| img-151.jpg | `media-generation-dec8-img151-0-21c65b0a-c30c-4615-80ec-a91af1f96767.jpg` | Concrete Hexagon Planters with Gold Trim DIY | Concrete Garden Crafts |
+| img-152.jpg | `media-generation-dec8-img152-0-284b5caf-4503-441d-93d2-ed539e9994a5.jpg` | Concrete Garden Obelisk with Climbing Plants DIY | Concrete Garden Crafts |
+| img-153.jpg | `media-generation-dec8-img153-0-591e46bd-beaf-49c1-9c11-a894b400161c.jpg` | Concrete Bird Bath with Copper Pipe Stand DIY | Concrete Garden Crafts |
+| img-154.jpg | `media-generation-dec8-img154-0-79c52633-39c6-4082-8744-7dd244fc4fcb.jpg` | Concrete Tabletop Planters with Air Plants DIY | Concrete Garden Crafts |
+| img-155.jpg | `media-generation-dec8-img155-0-deb219e0-dd55-4c72-b9e8-6f6f6e7cd997.jpg` | Cherry Wood Index Card Box with Brass Corners | Index Card Storage Systems |
+| img-156.jpg | `media-generation-dec8-img156-0-88307669-583e-4c49-9469-e66f3b52af4a.jpg` | Rattan Index Card Storage Basket with Linen Lining | Index Card Storage Systems |
+| img-157.jpg | `media-generation-dec8-img157-0-45f69ef1-dbd3-45fb-9ff4-05c8151d54cc.jpg` | Forest Green Metal Index Card File Box with Gold Label Holders | Index Card Storage Systems |
+| img-158.jpg | `media-generation-dec8-img158-0-c71750ce-791c-42b2-9064-9db496fefb92.jpg` | Marble Index Card Holder with Brass Dividers | Index Card Storage Systems |
+| img-159.jpg | `media-generation-dec8-img159-0-13fec718-c83e-4e1a-9efa-f282ed797a73.jpg` | Blush Pink Fabric Index Card Box with Gold Zipper | Index Card Storage Systems |
+| img-160.jpg | `media-generation-dec8-img160-0-b686d024-07a4-442b-85fd-8dab1bde955a.jpg` | Electric Blue Coffin Acrylic Nails with Silver Glitter | Colorful Acrylic Nails |
+| img-161.jpg | `media-generation-dec8-img161-0-3ec64264-975e-459e-aeea-8210171904d3.jpg` | Burgundy Red Almond Acrylic Nails with Gold Foil | Colorful Acrylic Nails |
+| img-162.jpg | `media-generation-dec8-img162-0-af9d55e9-ae8a-401e-a535-072278c3f9e6.jpg` | Baby Pink Square Acrylic Nails with Pearl Accents | Colorful Acrylic Nails |
+| img-163.jpg | `media-generation-dec8-img163-0-6db46ddd-3e46-4895-9c1c-c160668e1c88.jpg` | Black Glossy Stiletto Acrylic Nails with Silver Rhinestones | Colorful Acrylic Nails |
+| img-164.jpg | `media-generation-dec8-img164-0-41982251-51cd-46a4-a089-5da66270b90d.jpg` | Rust Brown Oversized Knit Sweater with Dark Skinny Jeans | Brown Tops and Jeans |
+| img-165.jpg | `media-generation-dec8-img165-0-02c2c718-41e9-434b-8847-0023c9633149.jpg` | Beige Brown Knit Turtleneck Sweater with Blue Straight Jeans | Brown Tops and Jeans |
+| img-166.jpg | `media-generation-dec8-img166-0-64f96aad-073c-4b99-8167-882cc4c1c20f.jpg` | Dark Chocolate Brown Suede Jacket with Cream Top and Black Jeans | Brown Tops and Jeans |
+| img-167.jpg | `media-generation-dec8-img167-0-1192a561-6bb7-4c3a-abf3-7ec153af6d2d.jpg` | Sable Brown Chunky Knit Sweater with Light Wash Straight Jeans | Brown Tops and Jeans |
+| img-168.jpg | `media-generation-dec8-img168-0-7dfcb6c6-cd29-4a64-ae0b-1596a0208f16.jpg` | Maroon Corduroy Pinafore Dress with White Blouse | Corduroy Dresses and Overalls |
+| img-169.jpg | `media-generation-dec8-img169-0-19c8b3b4-881b-463b-9304-b8dd0eb2bb38.jpg` | Beige Corduroy Overall Dress with Cream Turtleneck | Corduroy Dresses and Overalls |
+| img-170.jpg | `media-generation-dec8-img170-0-821dc73f-60a8-4285-8f07-69eeafb2684d.jpg` | Dusty Pink Corduroy Dungaree Dress with White Tee | Corduroy Dresses and Overalls |
+| img-171.jpg | `media-generation-dec8-img171-0-7f811c13-6c96-4deb-98f8-ea78921348c1.jpg` | Hunter Green Corduroy Overalls with Cream Knit Sweater | Corduroy Dresses and Overalls |
