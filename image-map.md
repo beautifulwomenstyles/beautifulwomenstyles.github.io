@@ -175,3 +175,12 @@ Each `img-NN.jpg` is one of our own pin images, copied from `~/workspace/pintere
 | img-169.jpg | `media-generation-dec8-img169-0-19c8b3b4-881b-463b-9304-b8dd0eb2bb38.jpg` | Beige Corduroy Overall Dress with Cream Turtleneck | Corduroy Dresses and Overalls |
 | img-170.jpg | `media-generation-dec8-img170-0-821dc73f-60a8-4285-8f07-69eeafb2684d.jpg` | Dusty Pink Corduroy Dungaree Dress with White Tee | Corduroy Dresses and Overalls |
 | img-171.jpg | `media-generation-dec8-img171-0-7f811c13-6c96-4deb-98f8-ea78921348c1.jpg` | Hunter Green Corduroy Overalls with Cream Knit Sweater | Corduroy Dresses and Overalls |
+| img-172.jpg | `media-generation-dec9-img172-0-2e29820b-36a0-4a38-bcc4-55d7118a0018.webp` | Concrete Garden Stepping Stones with Painted Flowers DIY | Concrete Garden Crafts |
+| img-173.jpg | `media-generation-dec9-img173-0-a96a75fa-ee42-49bf-ab32-d8ca7db9a08b.webp` | Maple Wood Index Card Box with Brass Label Holders | Index Card Storage Systems |
+| img-174.jpg | `media-generation-dec9-img174-0-9a9417e2-f75f-40ed-a08b-250d379ccb90.webp` | Crimson Red Coffin Acrylic Nails with Gold Glitter | Colorful Acrylic Nails |
+| img-175.jpg | `media-generation-dec9-img175-0-5ac56927-d0da-4a14-82aa-4e6ceae3d776.webp` | Lilac Ombre Almond Acrylic Nails with Silver Glitter | Colorful Acrylic Nails |
+| img-176.jpg | `media-generation-dec9-img176-0-9973b7f3-95c4-43bb-848d-910566e42f4a.webp` | Mahogany Brown Oversized Knit Sweater with Blue Straight Jeans | Brown Tops and Jeans |
+| img-177.jpg | `media-generation-dec9-img177-0-7965e2bd-c47c-4d84-8d75-5bfc22e06401.webp` | Cappuccino Brown Ribbed Knit Sweater with Dark Wide-Leg Jeans | Brown Tops and Jeans |
+| img-178.jpg | `media-generation-dec9-img178-0-2142c110-1c5b-46d2-9b1b-91fa5b0d0077.webp` | Wine Red Corduroy Pinafore Dress with Cream Blouse | Corduroy Dresses and Overalls |
+| img-179.jpg | `media-generation-dec9-img179-0-d3d0b36b-5f1a-4426-8bb5-27bbe5c0af38.webp` | Khaki Corduroy Overall Dress with White Turtleneck | Corduroy Dresses and Overalls |
+| img-180.jpg | `media-generation-dec9-img180-0-42c9b6ea-1459-463f-a130-9d36432c60f3.webp` | Blush Pink Corduroy Dungaree Dress with Cream Knit Sweater | Corduroy Dresses and Overalls |
