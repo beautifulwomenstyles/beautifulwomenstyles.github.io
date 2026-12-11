@@ -4,11 +4,11 @@ Static GitHub Pages site for the Beautiful Women Style project. Pure HTML + CSS 
 
 ## Structure
 
-- `index.html` — homepage: tagline, filter pills, grid of all 180 looks, Collections section
+- `index.html` — homepage: tagline, filter pills, grid of all 202 looks, Collections section
 - `looks/<slug>.html` — one page per look: title, board link, publish date, main photo, Related Looks, Previous / Next
 - `boards/<slug>.html` — one page per board (7 boards), listing that board's looks
 - `assets/css/style.css`, `assets/js/main.js`, `assets/js/track.js`
-- `assets/img/img-01.jpg` … `assets/img/img-180.jpg` — our own AI-generated pin images (see `image-map.md`)
+- `assets/img/img-01.jpg` … `assets/img/img-202.jpg` — our own AI-generated pin images (see `image-map.md`)
 - `privacy.html`, `sitemap.xml`, `rss.xml`
 
 ## Ads
@@ -30,4 +30,4 @@ IMPORTANT: the ad snippet currently uses the Adsterra key copied from the exampl
 
 ## Images
 
-All 180 images are our own AI-generated pin images, first published on Pinterest (8 on 2026-11-29, 7 on 2026-11-30, 22 on 2026-12-01, 22 on 2026-12-02, 22 on 2026-12-03, 22 on 2026-12-04, 2 on 2026-12-05, 22 on 2026-12-06, 22 on 2026-12-07, 22 on 2026-12-08, 9 on 2026-12-09). See `image-map.md` for the source filename, title and board of each image.
+All 202 images are our own AI-generated pin images, first published on Pinterest (8 on 2026-11-29, 7 on 2026-11-30, 22 on 2026-12-01, 22 on 2026-12-02, 22 on 2026-12-03, 22 on 2026-12-04, 2 on 2026-12-05, 22 on 2026-12-06, 22 on 2026-12-07, 22 on 2026-12-08, 9 on 2026-12-09, 22 on 2026-12-11). See `image-map.md` for the source filename, title and board of each image.
