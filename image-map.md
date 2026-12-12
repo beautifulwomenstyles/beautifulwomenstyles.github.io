@@ -206,3 +206,25 @@ Each `img-NN.jpg` is one of our own pin images, copied from `~/workspace/pintere
 | img-200.jpg | `media-generation-dec11-img200-0-ce065df3-62c0-4f1c-836c-5b9879ee4357.jpg` | Burgundy Corduroy Pinafore Overalls with White Turtleneck | Corduroy Dresses and Overalls |
 | img-201.jpg | `media-generation-dec11-img201-0-e5293a58-7c6e-4c3d-bc5a-12f429f7cf29.jpg` | Forest Green Corduroy Midi Dress with Cream Blouse | Corduroy Dresses and Overalls |
 | img-202.jpg | `media-generation-dec11-img202-0-8235f48a-42e7-4b90-a965-dfc8355bbb97.jpg` | Mustard Yellow Corduroy Dungaree Dress with White Tee | Corduroy Dresses and Overalls |
+| img-203.jpg | `media-generation-dec12-img203-0-2fb409fa-6133-4cf8-b172-5f7bc3ddd752.jpg` | Emerald Green and Gold Christmas Nails with Snowflake Art | Christmas Nail Art |
+| img-204.jpg | `media-generation-dec12-img204-0-4355bfb7-5ea0-47a6-93bc-a52ebda4c418.jpg` | Dark Green Christmas Nails with Gold Snowflakes and Glitter Tips | Christmas Nail Art |
+| img-205.jpg | `media-generation-dec12-img205-0-cbd6881a-4020-45f1-ac39-dde5205fa33b.jpg` | Emerald Green Christmas Nails with Gold Foil Snowflakes | Christmas Nail Art |
+| img-206.jpg | `media-generation-dec12-img206-0-e21da5a0-e3fa-4f2f-bfa0-0e2be071d1e9.jpg` | Glossy Emerald Green Snowflake Nails for Christmas | Christmas Nail Art |
+| img-207.jpg | `media-generation-dec12-img207-0-9a4380e4-c18c-4e7a-ba00-3eedf8fa9fa2.jpg` | Emerald Green Matte Christmas Nails with Gold Snowflakes | Christmas Nail Art |
+| img-208.jpg | `media-generation-dec12-img208-0-a8bca6ea-ab54-4abb-83c3-5f6aec0d6617.jpg` | Emerald Green and White Christmas Nails with Gold Snowflake Accents | Christmas Nail Art |
+| img-209.jpg | `media-generation-dec12-img209-0-0e5b8719-27b4-4282-afad-cf69208cebd4.jpg` | Cherry Wood Index Card Storage Box with Brass Label Holders | Index Card Storage Systems |
+| img-210.jpg | `media-generation-dec12-img210-0-7670509b-ea26-47b1-9493-db19b1bbe09c.jpg` | White Painted Wood Index Card Storage Box with Gold Handles | Index Card Storage Systems |
+| img-211.jpg | `media-generation-dec12-img211-0-4da2a644-31d5-4c1c-97dd-8e0372a7f70f.jpg` | Mahogany Index Card File Box with Metal Label Holders | Index Card Storage Systems |
+| img-212.jpg | `media-generation-dec12-img212-0-a2da3cd3-0cb9-4ee0-b00d-385b7d008360.jpg` | Woven Rattan Index Card Storage Box with Wooden Lid | Index Card Storage Systems |
+| img-213.jpg | `media-generation-dec12-img213-0-d7034e1c-098e-482e-9fb5-1eddb37d5ca7.jpg` | Black Metal Index Card Storage Box with Brass Handles | Index Card Storage Systems |
+| img-214.jpg | `media-generation-dec12-img214-0-814ba9f8-5779-4111-87cd-6ed4dbc1cff1.jpg` | Pine Wood Index Card Organizer Box with Leather Strap | Index Card Storage Systems |
+| img-215.jpg | `media-generation-dec12-img215-0-99a1f312-4bbc-4a5b-aff1-4cd378d93a2d.jpg` | Rainbow Gradient Almond Acrylic Nails with Glitter | Colorful Acrylic Nails |
+| img-216.jpg | `media-generation-dec12-img216-0-68c4e4d4-5b75-4a1e-8ec0-55d8dfe1741c.jpg` | Hot Pink Stiletto Acrylic Nails with Silver Rhinestones | Colorful Acrylic Nails |
+| img-217.jpg | `media-generation-dec12-img217-0-f6c20e00-790e-4a00-8d2d-8ae3f9ee6193.jpg` | Cobalt Blue Coffin Acrylic Nails with White Swirls | Colorful Acrylic Nails |
+| img-218.jpg | `media-generation-dec12-img218-0-52a37630-a3ce-4d85-b00b-5e7bbad3bbcf.jpg` | Tangerine Orange Square Acrylic Nails with Gold Foil | Colorful Acrylic Nails |
+| img-219.jpg | `media-generation-dec12-img219-0-89cbe303-ceca-4b1e-81d2-7a959eb5de0e.jpg` | Jade Green Almond Acrylic Nails with Pearl Accents | Colorful Acrylic Nails |
+| img-220.jpg | `media-generation-dec12-img220-0-0b8b5b57-f68e-4058-95c9-2daa97712142.jpg` | Denim Blue Corduroy Pinafore Dress with White Blouse | Corduroy Dresses and Overalls |
+| img-221.jpg | `media-generation-dec12-img221-0-551ab53a-a052-4dec-b090-aacfc65c73bf.jpg` | Cranberry Red Corduroy Dungaree Dress with Cream Sweater | Corduroy Dresses and Overalls |
+| img-222.jpg | `media-generation-dec12-img222-0-41c6606a-f26c-47af-ac1d-91f07620dfb6.jpg` | Sage Green Corduroy Overall Dress with White Tee | Corduroy Dresses and Overalls |
+| img-223.jpg | `media-generation-dec12-img223-0-4952b39a-868e-4480-a785-8a353a6755fb.jpg` | Tan Corduroy Midi Dress with Brown Turtleneck | Corduroy Dresses and Overalls |
+| img-224.jpg | `media-generation-dec12-img224-0-b842935c-f518-40ff-9974-c4486c5c4189.jpg` | Lavender Purple Corduroy Pinafore Dress with White Blouse | Corduroy Dresses and Overalls |
