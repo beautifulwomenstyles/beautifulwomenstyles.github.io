@@ -228,3 +228,19 @@ Each `img-NN.jpg` is one of our own pin images, copied from `~/workspace/pintere
 | img-222.jpg | `media-generation-dec12-img222-0-41c6606a-f26c-47af-ac1d-91f07620dfb6.jpg` | Sage Green Corduroy Overall Dress with White Tee | Corduroy Dresses and Overalls |
 | img-223.jpg | `media-generation-dec12-img223-0-4952b39a-868e-4480-a785-8a353a6755fb.jpg` | Tan Corduroy Midi Dress with Brown Turtleneck | Corduroy Dresses and Overalls |
 | img-224.jpg | `media-generation-dec12-img224-0-b842935c-f518-40ff-9974-c4486c5c4189.jpg` | Lavender Purple Corduroy Pinafore Dress with White Blouse | Corduroy Dresses and Overalls |
+| img-225.jpg | `media-generation-dec13-img225-0-e73252cb-1feb-41fa-ae6c-1f7453a79d6a.jpg` | Emerald Green Christmas Nails with Gold Snowflake Charms | Christmas Nail Art |
+| img-226.jpg | `media-generation-dec13-img226-0-c421bb8a-b3a4-45d1-ac31-841eada1731d.jpg` | Emerald Green and Gold Glitter Christmas Nails with Snowflakes | Christmas Nail Art |
+| img-227.jpg | `media-generation-dec13-img227-0-3e733983-8057-422a-82af-02fbb994454d.jpg` | Emerald Green Christmas Nails with Gold Snowflake French Tips | Christmas Nail Art |
+| img-228.jpg | `media-generation-dec13-img228-0-584400cb-8df1-4ba6-ae97-2ea80222afce.jpg` | Teak Wood Index Card Storage Box with Brass Handles | Index Card Storage Systems |
+| img-229.jpg | `media-generation-dec13-img229-0-d5d779a4-16b4-48c7-a684-6bc340343f15.jpg` | Grey Metal Index Card File Box with Label Holders | Index Card Storage Systems |
+| img-230.jpg | `media-generation-dec13-img230-0-2b2e4147-d1b9-4fe1-b473-7f372a240d06.jpg` | Walnut and Brass Index Card Organizer Box for Desk | Index Card Storage Systems |
+| img-231.jpg | `media-generation-dec13-img231-0-9061a096-dd9f-49be-b621-d578476f3007.jpg` | Neon Green Square Acrylic Nails with White Swirls | Colorful Acrylic Nails |
+| img-232.jpg | `media-generation-dec13-img232-0-0a72bd0f-a27b-47ea-aeb0-1b47bf1dc4af.jpg` | Royal Purple Coffin Acrylic Nails with Gold Glitter | Colorful Acrylic Nails |
+| img-233.jpg | `media-generation-dec13-img233-0-e307962f-5cbe-497a-9602-4bba4550d886.jpg` | Cherry Red Almond Acrylic Nails with Silver Rhinestones | Colorful Acrylic Nails |
+| img-234.jpg | `media-generation-dec13-img234-0-4c2b008c-6fb2-421f-b462-10f18eb098cc.jpg` | Sky Blue Stiletto Acrylic Nails with Pearl Accents | Colorful Acrylic Nails |
+| img-235.jpg | `media-generation-dec13-img235-0-4eb8cb09-c096-4793-997a-f21917c44bb1.jpg` | Sunset Orange Ombre Acrylic Nails with Glitter | Colorful Acrylic Nails |
+| img-236.jpg | `media-generation-dec13-img236-0-fbbd459e-44a6-4176-9b47-36f8f2dfd2ec.jpg` | Teal Green Corduroy Pinafore Dress with Cream Blouse | Corduroy Dresses and Overalls |
+| img-237.jpg | `media-generation-dec13-img237-0-987b3fad-1d09-426a-9ef5-8e6de4a65de8.jpg` | Plum Purple Corduroy Dungaree Dress with White Sweater | Corduroy Dresses and Overalls |
+| img-238.jpg | `media-generation-dec13-img238-0-fb1ac685-159f-4788-837f-933f0dd32292.jpg` | Charcoal Grey Corduroy Overall Dress with Black Turtleneck | Corduroy Dresses and Overalls |
+| img-239.jpg | `media-generation-dec13-img239-0-d08cee00-7a56-4e67-865f-acaaf32c89ea.jpg` | Moss Green Corduroy Midi Dress with Cream Turtleneck | Corduroy Dresses and Overalls |
+| img-240.jpg | `media-generation-dec13-img240-0-69a3fea6-e006-49e6-9215-3b1d7b3f62a0.jpg` | Brick Red Corduroy Pinafore Dress with Beige Sweater | Corduroy Dresses and Overalls |
