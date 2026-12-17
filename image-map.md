@@ -244,3 +244,25 @@ Each `img-NN.jpg` is one of our own pin images, copied from `~/workspace/pintere
 | img-238.jpg | `media-generation-dec13-img238-0-fb1ac685-159f-4788-837f-933f0dd32292.jpg` | Charcoal Grey Corduroy Overall Dress with Black Turtleneck | Corduroy Dresses and Overalls |
 | img-239.jpg | `media-generation-dec13-img239-0-d08cee00-7a56-4e67-865f-acaaf32c89ea.jpg` | Moss Green Corduroy Midi Dress with Cream Turtleneck | Corduroy Dresses and Overalls |
 | img-240.jpg | `media-generation-dec13-img240-0-69a3fea6-e006-49e6-9215-3b1d7b3f62a0.jpg` | Brick Red Corduroy Pinafore Dress with Beige Sweater | Corduroy Dresses and Overalls |
+| img-241.jpg | `dec17-img241-final.jpg` | Emerald Green Christmas Nails with Gold Star and Snowflake Art | Christmas Nail Art |
+| img-242.jpg | `dec17-img242-final.jpg` | Deep Emerald Christmas Nails with Gold Glitter Stars | Christmas Nail Art |
+| img-243.jpg | `dec17-img243-final.jpg` | Emerald Green Almond Christmas Nails with Gold Snowflakes | Christmas Nail Art |
+| img-244.jpg | `dec17-img244-final.jpg` | Emerald Green Christmas Nails with Gold Holly Accents | Christmas Nail Art |
+| img-245.jpg | `dec17-img245-final.jpg` | Emerald and Gold Christmas Nails with Snowflake Glitter Tips | Christmas Nail Art |
+| img-246.jpg | `dec17-img246-final.jpg` | Emerald Green Coffin Christmas Nails with Gold Snowflake Art | Christmas Nail Art |
+| img-247.jpg | `dec17-img247-final.jpg` | Oak Wood Index Card Storage Box with Brass Pull Handles | Index Card Storage Systems |
+| img-248.jpg | `dec17-img248-final.jpg` | Sage Green Metal Index Card File Box with Gold Label Holders | Index Card Storage Systems |
+| img-249.jpg | `dec17-img249-final.jpg` | Dark Teak Index Card Organizer Box with Leather Handles | Index Card Storage Systems |
+| img-250.jpg | `dec17-img250-final.jpg` | Cream Metal Index Card Storage Box with Wooden Lid | Index Card Storage Systems |
+| img-251.jpg | `dec17-img251-final.jpg` | Walnut Wood Index Card Box with Glass Front Panel | Index Card Storage Systems |
+| img-252.jpg | `dec17-img252-final.jpg` | Bamboo and Brass Index Card Storage Box for Desk | Index Card Storage Systems |
+| img-253.jpg | `dec17-img253-final.jpg` | Rainbow Ombre Coffin Acrylic Nails with Glitter | Colorful Acrylic Nails |
+| img-254.jpg | `dec17-img254-final.jpg` | Hot Pink Almond Acrylic Nails with White Swirl Art | Colorful Acrylic Nails |
+| img-255.jpg | `dec17-img255-final.jpg` | Emerald Green Stiletto Acrylic Nails with Gold Foil | Colorful Acrylic Nails |
+| img-256.jpg | `dec17-img256-final.jpg` | Lavender Purple Square Acrylic Nails with Pearl Accents | Colorful Acrylic Nails |
+| img-257.jpg | `dec17-img257-final.jpg` | Bold Multicolour Rainbow Acrylic Nails with Glossy Finish | Colorful Acrylic Nails |
+| img-258.jpg | `dec17-img258-final.jpg` | Olive Green Corduroy Pinafore Dress with Striped Tee | Corduroy Dresses and Overalls |
+| img-259.jpg | `dec17-img259-final.jpg` | Rust Brown Corduroy Overall Dress with Cream Sweater | Corduroy Dresses and Overalls |
+| img-260.jpg | `dec17-img260-final.jpg` | Navy Blue Corduroy Dungaree Dress with White Turtleneck | Corduroy Dresses and Overalls |
+| img-261.jpg | `dec17-img261-final.jpg` | Mustard Gold Corduroy Midi Dress with Black Turtleneck | Corduroy Dresses and Overalls |
+| img-262.jpg | `dec17-img262-final.jpg` | Dusty Rose Corduroy Pinafore Dress with Ivory Blouse | Corduroy Dresses and Overalls |
