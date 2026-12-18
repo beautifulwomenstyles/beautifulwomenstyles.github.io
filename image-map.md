@@ -266,3 +266,25 @@ Each `img-NN.jpg` is one of our own pin images, copied from `~/workspace/pintere
 | img-260.jpg | `dec17-img260-final.jpg` | Navy Blue Corduroy Dungaree Dress with White Turtleneck | Corduroy Dresses and Overalls |
 | img-261.jpg | `dec17-img261-final.jpg` | Mustard Gold Corduroy Midi Dress with Black Turtleneck | Corduroy Dresses and Overalls |
 | img-262.jpg | `dec17-img262-final.jpg` | Dusty Rose Corduroy Pinafore Dress with Ivory Blouse | Corduroy Dresses and Overalls |
+| img-263.jpg | `dec18-img263-final.jpg` | Emerald Green Christmas Nails with Gold Reindeer Charms | Christmas Nail Art |
+| img-264.jpg | `dec18-img264-final.jpg` | Emerald and White Christmas Nails with Gold Snowflake Tips | Christmas Nail Art |
+| img-265.jpg | `dec18-img265-final.jpg` | Deep Green Christmas Nails with Gold Star Glitter | Christmas Nail Art |
+| img-266.jpg | `dec18-img266-final.jpg` | Emerald Green Square Christmas Nails with Gold Snowflakes | Christmas Nail Art |
+| img-267.jpg | `dec18-img267-final.jpg` | Emerald Green Christmas Nails with Gold Ribbon Bows | Christmas Nail Art |
+| img-268.jpg | `dec18-img268-final.jpg` | Emerald Green Stiletto Christmas Nails with Gold Snowflake Art | Christmas Nail Art |
+| img-269.jpg | `dec18-img269-final.jpg` | Ash Wood Index Card Storage Box with Black Metal Handles | Index Card Storage Systems |
+| img-270.jpg | `dec18-img270-final.jpg` | Blush Pink Metal Index Card File Box with Gold Label Holders | Index Card Storage Systems |
+| img-271.jpg | `dec18-img271-final.jpg` | Maple Wood Index Card Organizer Box with Brass Corners | Index Card Storage Systems |
+| img-272.jpg | `dec18-img272-final.jpg` | Deep Teal Metal Index Card Storage Box with Wooden Lid | Index Card Storage Systems |
+| img-273.jpg | `dec18-img273-final.jpg` | Natural Oak Index Card Box with Glass Lid and Brass Latch | Index Card Storage Systems |
+| img-274.jpg | `dec18-img274-final.jpg` | Neon Pink Coffin Acrylic Nails with Glitter Tips | Colorful Acrylic Nails |
+| img-275.jpg | `dec18-img275-final.jpg` | Royal Blue Almond Acrylic Nails with Silver Stars | Colorful Acrylic Nails |
+| img-276.jpg | `dec18-img276-final.jpg` | Lime Green Square Acrylic Nails with White Daisy Art | Colorful Acrylic Nails |
+| img-277.jpg | `dec18-img277-final.jpg` | Coral Pink Stiletto Acrylic Nails with Pearl Accents | Colorful Acrylic Nails |
+| img-278.jpg | `dec18-img278-final.jpg` | Purple and Pink Ombre Acrylic Nails with Glitter | Colorful Acrylic Nails |
+| img-279.jpg | `dec18-img279-final.jpg` | Yellow Almond Acrylic Nails with Rainbow Swirl Art | Colorful Acrylic Nails |
+| img-280.jpg | `dec18-img280-final.jpg` | Bottle Green Corduroy Pinafore Dress with Cream Blouse | Corduroy Dresses and Overalls |
+| img-281.jpg | `dec18-img281-final.jpg` | Camel Brown Corduroy Overall Dress with White Turtleneck | Corduroy Dresses and Overalls |
+| img-282.jpg | `dec18-img282-final.jpg` | Burgundy Wine Corduroy Midi Dress with Black Sweater | Corduroy Dresses and Overalls |
+| img-283.jpg | `dec18-img283-final.jpg` | Denim Blue Corduroy Dungaree Dress with Striped Sweater | Corduroy Dresses and Overalls |
+| img-284.jpg | `dec18-img284-final.jpg` | Terracotta Corduroy Pinafore Dress with Ivory Turtleneck | Corduroy Dresses and Overalls |
