@@ -288,3 +288,19 @@ Each `img-NN.jpg` is one of our own pin images, copied from `~/workspace/pintere
 | img-282.jpg | `dec18-img282-final.jpg` | Burgundy Wine Corduroy Midi Dress with Black Sweater | Corduroy Dresses and Overalls |
 | img-283.jpg | `dec18-img283-final.jpg` | Denim Blue Corduroy Dungaree Dress with Striped Sweater | Corduroy Dresses and Overalls |
 | img-284.jpg | `dec18-img284-final.jpg` | Terracotta Corduroy Pinafore Dress with Ivory Turtleneck | Corduroy Dresses and Overalls |
+| img-285.jpg | `dec19-img285-final.jpg` | Emerald Green Christmas Nails with Gold Snowflake Garland | Christmas Nail Art |
+| img-286.jpg | `dec19-img286-final.jpg` | Emerald and Gold Christmas Nails with Glitter Star Tips | Christmas Nail Art |
+| img-287.jpg | `dec19-img287-final.jpg` | Deep Emerald Christmas Nails with Gold Pine Branch Art | Christmas Nail Art |
+| img-288.jpg | `dec19-img288-final.jpg` | Emerald Green Almond Christmas Nails with Gold Bauble Accents | Christmas Nail Art |
+| img-289.jpg | `dec19-img289-final.jpg` | Emerald Green Christmas Nails with Gold Candy Cane Stripes | Christmas Nail Art |
+| img-290.jpg | `dec19-img290-final.jpg` | Emerald Green Coffin Christmas Nails with Gold Glitter Snowflakes | Christmas Nail Art |
+| img-291.jpg | `dec19-img291-final.jpg` | Beech Wood Index Card Storage Box with Antique Brass Latch | Index Card Storage Systems |
+| img-292.jpg | `dec19-img292-final.jpg` | Navy Blue Metal Index Card File Box with Silver Label Holders | Index Card Storage Systems |
+| img-293.jpg | `dec19-img293-final.jpg` | Smoked Oak Index Card Organizer Box with Leather Pull Handles | Index Card Storage Systems |
+| img-294.jpg | `dec19-img294-final.jpg` | Turquoise Almond Acrylic Nails with White Flower Art | Colorful Acrylic Nails |
+| img-295.jpg | `dec19-img295-final.jpg` | Magenta Coffin Acrylic Nails with Silver Glitter Fade | Colorful Acrylic Nails |
+| img-296.jpg | `dec19-img296-final.jpg` | Peach Orange Square Acrylic Nails with Gold Heart Accents | Colorful Acrylic Nails |
+| img-297.jpg | `dec19-img297-final.jpg` | Forest Green Corduroy Overall Dress with Mustard Sweater | Corduroy Dresses and Overalls |
+| img-298.jpg | `dec19-img298-final.jpg` | Chocolate Brown Corduroy Pinafore Dress with Cream Turtleneck | Corduroy Dresses and Overalls |
+| img-299.jpg | `dec19-img299-final.jpg` | Slate Blue Corduroy Midi Dress with White Blouse | Corduroy Dresses and Overalls |
+| img-300.jpg | `dec19-img300-final.jpg` | Wine Red Corduroy Dungaree Dress with Beige Sweater | Corduroy Dresses and Overalls |
