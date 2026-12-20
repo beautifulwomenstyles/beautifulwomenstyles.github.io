@@ -304,3 +304,25 @@ Each `img-NN.jpg` is one of our own pin images, copied from `~/workspace/pintere
 | img-298.jpg | `dec19-img298-final.jpg` | Chocolate Brown Corduroy Pinafore Dress with Cream Turtleneck | Corduroy Dresses and Overalls |
 | img-299.jpg | `dec19-img299-final.jpg` | Slate Blue Corduroy Midi Dress with White Blouse | Corduroy Dresses and Overalls |
 | img-300.jpg | `dec19-img300-final.jpg` | Wine Red Corduroy Dungaree Dress with Beige Sweater | Corduroy Dresses and Overalls |
+| img-301.jpg | `dec20-img301-final.jpg` | Emerald Green New Year Nails with Gold Glitter Stars | Christmas Nail Art |
+| img-302.jpg | `dec20-img302-final.jpg` | Emerald Green Christmas Nails with Gold Wreath Accents | Christmas Nail Art |
+| img-303.jpg | `dec20-img303-final.jpg` | Emerald and Gold New Year Nails with Snowflake Glitter | Christmas Nail Art |
+| img-304.jpg | `dec20-img304-final.jpg` | Deep Emerald Christmas Nails with Gold Bell Charms | Christmas Nail Art |
+| img-305.jpg | `dec20-img305-final.jpg` | Emerald Green Almond New Year Nails with Gold Firework Art | Christmas Nail Art |
+| img-306.jpg | `dec20-img306-final.jpg` | Emerald Green Christmas Nails with Gold Mistletoe Art | Christmas Nail Art |
+| img-307.jpg | `dec20-img307-final.jpg` | Black Sheer Mesh Top with Gold Chain Detail and Satin Skirt | Sheer and Mesh Tops |
+| img-308.jpg | `dec20-img308-final.jpg` | White Sheer Mesh Blouse with Pearl Collar and Beige Trousers | Sheer and Mesh Tops |
+| img-309.jpg | `dec20-img309-final.jpg` | Burgundy Sheer Mesh Top with Velvet Camisole and Black Skirt | Sheer and Mesh Tops |
+| img-310.jpg | `dec20-img310-final.jpg` | Champagne Sheer Mesh Top with Sequin Camisole and Cream Trousers | Sheer and Mesh Tops |
+| img-311.jpg | `dec20-img311-final.jpg` | Forest Green Sheer Mesh Blouse with Gold Embroidery and Cream Skirt | Sheer and Mesh Tops |
+| img-312.jpg | `dec20-img312-final.jpg` | Dusty Blue Sheer Mesh Top with Ruffle Neckline and White Trousers | Sheer and Mesh Tops |
+| img-313.jpg | `dec20-img313-final.jpg` | Hickory Wood Index Card Storage Box with Antique Brass Handles | Index Card Storage Systems |
+| img-314.jpg | `dec20-img314-final.jpg` | Cream Metal Index Card File Box with Walnut Wood Lid | Index Card Storage Systems |
+| img-315.jpg | `dec20-img315-final.jpg` | Olive Green Metal Index Card Storage Box with Brass Label Holders | Index Card Storage Systems |
+| img-316.jpg | `dec20-img316-final.jpg` | Natural Bamboo Index Card Organizer Box with Leather Handles | Index Card Storage Systems |
+| img-317.jpg | `dec20-img317-final.jpg` | Charcoal Grey Wood Index Card Box with Silver Label Plates | Index Card Storage Systems |
+| img-318.jpg | `dec20-img318-final.jpg` | Concrete Garden Stepping Stones with Mosaic Flower Design DIY | Concrete Garden Crafts |
+| img-319.jpg | `dec20-img319-final.jpg` | Concrete Succulent Planters with Gold Leaf Trim DIY | Concrete Garden Crafts |
+| img-320.jpg | `dec20-img320-final.jpg` | Concrete Bird Bath with Mosaic Tile Basin DIY | Concrete Garden Crafts |
+| img-321.jpg | `dec20-img321-final.jpg` | Concrete Garden Lanterns with Cutout Star Pattern DIY | Concrete Garden Crafts |
+| img-322.jpg | `dec20-img322-final.jpg` | Concrete Herb Planters with Chalkboard Labels DIY | Concrete Garden Crafts |
