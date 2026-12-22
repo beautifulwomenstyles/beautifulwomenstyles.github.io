@@ -348,3 +348,19 @@ Each `img-NN.jpg` is one of our own pin images, copied from `~/workspace/pintere
 | img-342.jpg | `dec21-img342-final.jpg` | Concrete Bird Feeder with Mosaic Tile Roof DIY | Concrete Garden Crafts |
 | img-343.jpg | `dec21-img343-final.jpg` | Concrete Garden Fire Bowl with Pebble Rim DIY | Concrete Garden Crafts |
 | img-344.jpg | `dec21-img344-final.jpg` | Concrete Succulent Wreath Planter with Moss Accents DIY | Concrete Garden Crafts |
+| img-345.jpg | `dec22-img345-final.jpg` | Emerald Green Christmas Nails with Gold Ornament Art | Christmas Nail Art |
+| img-346.jpg | `dec22-img346-final.jpg` | Emerald Green New Year Nails with Gold Clock Sparkle | Christmas Nail Art |
+| img-347.jpg | `dec22-img347-final.jpg` | Deep Emerald Christmas Nails with Gold Snow Globe Art | Christmas Nail Art |
+| img-348.jpg | `dec22-img348-final.jpg` | Emerald Green Almond New Year Nails with Gold Glitter Fade | Christmas Nail Art |
+| img-349.jpg | `dec22-img349-final.jpg` | Emerald Green Christmas Nails with Gold Gift Bow Art | Christmas Nail Art |
+| img-350.jpg | `dec22-img350-final.jpg` | Emerald and Gold New Year Nails with Firework Glitter Tips | Christmas Nail Art |
+| img-351.jpg | `dec22-img351-final.jpg` | Coral Sheer Mesh Top with White Camisole and Beige Midi Skirt | Sheer and Mesh Tops |
+| img-352.jpg | `dec22-img352-final.jpg` | Charcoal Grey Sheer Mesh Blouse with Pearl Buttons and Cream Trousers | Sheer and Mesh Tops |
+| img-353.jpg | `dec22-img353-final.jpg` | Apricot Sheer Mesh Blouse with Ruffle Cuffs and Cream Midi Skirt | Sheer and Mesh Tops |
+| img-354.jpg | `dec22-img354-final.jpg` | Royal Blue Sheer Mesh Blouse with Gold Embroidery and Black Trousers | Sheer and Mesh Tops |
+| img-355.jpg | `dec22-img355-final.jpg` | Mint Green Sheer Mesh Top with Satin Camisole and Cream Skirt | Sheer and Mesh Tops |
+| img-356.jpg | `dec22-img356-final.jpg` | Plum Sheer Mesh Blouse with Velvet Camisole and Beige Trousers | Sheer and Mesh Tops |
+| img-357.jpg | `dec22-img357-final.jpg` | Cherry Wood Index Card Storage Box with Brass Corner Guards | Index Card Storage Systems |
+| img-358.jpg | `dec22-img358-final.jpg` | Sage Green Metal Index Card File Box with Walnut Lid | Index Card Storage Systems |
+| img-359.jpg | `dec22-img359-final.jpg` | Concrete Garden Planters with Pebble Mosaic Bands DIY | Concrete Garden Crafts |
+| img-360.jpg | `dec22-img360-final.jpg` | Concrete Bird Bath with Pebble Rim and Mosaic Base DIY | Concrete Garden Crafts |
