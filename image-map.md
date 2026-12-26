@@ -430,3 +430,25 @@ Each `img-NN.jpg` is one of our own pin images, copied from `~/workspace/pintere
 | img-424.jpg | `dec25-img424-final.jpg` | Concrete Garden Waterfall Planter with Succulents DIY | Concrete Garden Crafts |
 | img-425.jpg | `dec25-img425-final.jpg` | Concrete Moon and Star Garden Plaques DIY | Concrete Garden Crafts |
 | img-426.jpg | `dec25-img426-final.jpg` | Concrete Frog Planters with Mosaic Backs DIY | Concrete Garden Crafts |
+| img-427.jpg | `dec26-img427-final.jpg` | Emerald Green Christmas Nails with Gold Comet Star Art | Christmas Nail Art |
+| img-428.jpg | `dec26-img428-final.jpg` | Emerald and Gold New Year Nails with Gold Sparkler Glitter | Christmas Nail Art |
+| img-429.jpg | `dec26-img429-final.jpg` | Deep Emerald Christmas Nails with Gold Snowflake Wreath Art | Christmas Nail Art |
+| img-430.jpg | `dec26-img430-final.jpg` | Emerald Green Almond New Year Nails with Gold Star Confetti Fade | Christmas Nail Art |
+| img-431.jpg | `dec26-img431-final.jpg` | Emerald Green Christmas Nails with Gold Pine Wreath Art | Christmas Nail Art |
+| img-432.jpg | `dec26-img432-final.jpg` | Emerald and Gold New Year Nails with Champagne Bottle Glitter | Christmas Nail Art |
+| img-433.jpg | `dec26-img433-final.jpg` | Burgundy Sheer Mesh Blouse with Gold Bead Cuffs and Cream Trousers | Sheer and Mesh Tops |
+| img-434.jpg | `dec26-img434-final.jpg` | Sky Blue Sheer Mesh Top with White Lace Camisole and Beige Skirt | Sheer and Mesh Tops |
+| img-435.jpg | `dec26-img435-final.jpg` | Forest Green Sheer Mesh Blouse with Silver Sequin Trim and Ivory Trousers | Sheer and Mesh Tops |
+| img-436.jpg | `dec26-img436-final.jpg` | Blush Pink Sheer Mesh Blouse with Pearl Collar Buttons and White Midi Skirt | Sheer and Mesh Tops |
+| img-437.jpg | `dec26-img437-final.jpg` | Crimson Red Sheer Mesh Top with Black Lace Camisole and Cream Trousers | Sheer and Mesh Tops |
+| img-438.jpg | `dec26-img438-final.jpg` | Amber Yellow Sheer Mesh Blouse with Gold Embroidery and Brown Skirt | Sheer and Mesh Tops |
+| img-439.jpg | `dec26-img439-final.jpg` | Zebrawood Index Card Storage Box with Brass Label Holders | Index Card Storage Systems |
+| img-440.jpg | `dec26-img440-final.jpg` | Dusty Pink Metal Index Card File Box with Oak Lid | Index Card Storage Systems |
+| img-441.jpg | `dec26-img441-final.jpg` | Teak Wood Index Card Organizer Box with Leather Handles | Index Card Storage Systems |
+| img-442.jpg | `dec26-img442-final.jpg` | Graphite Grey Metal Index Card Storage Box with Copper Latches | Index Card Storage Systems |
+| img-443.jpg | `dec26-img443-final.jpg` | Ivory Enamel Index Card Recipe Box with Walnut Handle | Index Card Storage Systems |
+| img-444.jpg | `dec26-img444-final.jpg` | Concrete Dragonfly Stepping Stones with Mosaic Wings DIY | Concrete Garden Crafts |
+| img-445.jpg | `dec26-img445-final.jpg` | Concrete Seashell Planters with Succulents DIY | Concrete Garden Crafts |
+| img-446.jpg | `dec26-img446-final.jpg` | Concrete Snail Planters with Mosaic Shells DIY | Concrete Garden Crafts |
+| img-447.jpg | `dec26-img447-final.jpg` | Concrete Bee Garden Ornaments with Mosaic Stripes DIY | Concrete Garden Crafts |
+| img-448.jpg | `dec26-img448-final.jpg` | Concrete Sunflower Stepping Stones with Mosaic Petals DIY | Concrete Garden Crafts |
