@@ -562,3 +562,25 @@ Each `img-NN.jpg` is one of our own pin images, copied from `~/workspace/pintere
 | img-556.jpg | `dec31-img556-final.jpg` | Turquoise and Coral Acrylic Nails with Seashell Art | Colorful Acrylic Nails |
 | img-557.jpg | `dec31-img557-final.jpg` | Lavender and Lemon Yellow Acrylic Nails with Bow Art | Colorful Acrylic Nails |
 | img-558.jpg | `dec31-img558-final.jpg` | Hot Pink and Black Acrylic Nails with Lightning Bolt Art | Colorful Acrylic Nails |
+| img-559.jpg | `jan1-img559-final.jpg` | Emerald Green New Year Nails with Gold Confetti Dot Art | Christmas Nail Art |
+| img-560.jpg | `jan1-img560-final.jpg` | Emerald and Gold New Year Nails with Gold Sequin Garland Art | Christmas Nail Art |
+| img-561.jpg | `jan1-img561-final.jpg` | Deep Emerald Almond New Year Nails with Gold Sparkler Burst Art | Christmas Nail Art |
+| img-562.jpg | `jan1-img562-final.jpg` | Emerald Green Coffin New Year Nails with Gold Mirror Stripe Art | Christmas Nail Art |
+| img-563.jpg | `jan1-img563-final.jpg` | Emerald and Gold New Year Nails with Gold Midnight Starburst Art | Christmas Nail Art |
+| img-564.jpg | `jan1-img564-final.jpg` | Emerald Green Square New Year Nails with Gold Glitter Cuticle Art | Christmas Nail Art |
+| img-565.jpg | `jan1-img565-final.jpg` | Andiroba Wood Index Card Storage Box with Brass Label Holders | Index Card Storage Systems |
+| img-566.jpg | `jan1-img566-final.jpg` | Sapphire Blue Metal Index Card File Box with Oak Lid | Index Card Storage Systems |
+| img-567.jpg | `jan1-img567-final.jpg` | Hornbeam Wood Index Card Organizer Box with Black Iron Handle | Index Card Storage Systems |
+| img-568.jpg | `jan1-img568-final.jpg` | Blush Pink Enamel Index Card Recipe Box with Silver Handle | Index Card Storage Systems |
+| img-569.jpg | `jan1-img569-final.jpg` | Merbau Wood Index Card Storage Box with Copper Label Holders | Index Card Storage Systems |
+| img-570.jpg | `jan1-img570-final.jpg` | Slate Blue Metal Index Card Storage Box with Cherry Wood Lid | Index Card Storage Systems |
+| img-571.jpg | `jan1-img571-final.jpg` | Concrete Snail Garden Ornaments with Mosaic Shell Swirls DIY | Concrete Garden Crafts |
+| img-572.jpg | `jan1-img572-final.jpg` | Concrete Diamond Stepping Stones with Mosaic Sun Centers DIY | Concrete Garden Crafts |
+| img-573.jpg | `jan1-img573-final.jpg` | Concrete Bucket Planters with Mosaic Rim Stripes DIY | Concrete Garden Crafts |
+| img-574.jpg | `jan1-img574-final.jpg` | Concrete Frog Garden Ornaments with Mosaic Back Spots DIY | Concrete Garden Crafts |
+| img-575.jpg | `jan1-img575-final.jpg` | Royal Purple Sheer Mesh Blouse with Pearl Cuffs and Cream Trousers | Sheer and Mesh Tops |
+| img-576.jpg | `jan1-img576-final.jpg` | Peach Sorbet Sheer Mesh Top with White Lace Trim and Beige Midi Skirt | Sheer and Mesh Tops |
+| img-577.jpg | `jan1-img577-final.jpg` | Violet Sheer Mesh Blouse with Gold Bead Collar and Ivory Trousers | Sheer and Mesh Tops |
+| img-578.jpg | `jan1-img578-final.jpg` | Magenta and Teal Acrylic Nails with Butterfly Art | Colorful Acrylic Nails |
+| img-579.jpg | `jan1-img579-final.jpg` | Lemon and Mint Acrylic Nails with Daisy Art | Colorful Acrylic Nails |
+| img-580.jpg | `jan1-img580-final.jpg` | Electric Blue and Silver Acrylic Nails with Star Art | Colorful Acrylic Nails |
